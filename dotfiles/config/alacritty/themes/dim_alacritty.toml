@@ -1,0 +1,30 @@
+[colors.normal]
+black = "#181818"
+red = "#b8757b"
+green = "#9aaa78"
+yellow = "#cbb17d"
+blue = "#7e9eaa"
+magenta = "#b17f9f"
+cyan = "#82aaa2"
+white = "#d8d8d8"
+
+[colors.bright]
+black = "#6b6b6b"
+red = "#ce858b"
+green = "#adbd88"
+yellow = "#dfc28d"
+blue = "#91b1bd"
+magenta = "#c492b2"
+cyan = "#97beb6"
+white = "#f0eeee"
+
+[colors.dim]
+black = "#0f0f0f"
+red = "#805257"
+green = "#65734d"
+yellow = "#8b784f"
+blue = "#526d77"
+magenta = "#78566e"
+cyan = "#52756e"
+white = "#8e8e8e"
+

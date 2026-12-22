@@ -1,0 +1,28 @@
+[window]
+dynamic_title = true
+decorations = "Full"
+opacity = 0.8
+blur = true
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[font]
+normal = { family = "ZedMono Nerd Font Mono" }
+size = 12
+
+[selection]
+semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
+save_to_clipboard = false
+
+[cursor]
+style = { shape = "Beam", blinking = "Off" }
+unfocused_hollow = true
+thickness = 0.15
+
+[mouse]
+hide_when_typing = false
+
+[general]
+import = ["themes/dim_alacritty.toml"]
